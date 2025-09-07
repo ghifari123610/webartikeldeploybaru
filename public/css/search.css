@@ -1,0 +1,116 @@
+/* Search Dropdown Styles */
+.search-dropdown {
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 1050;
+    max-width: 400px;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.15s ease;
+}
+
+.search-dropdown.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.search-dropdown .border-bottom {
+    border-color: #dee2e6 !important;
+}
+
+.search-dropdown .border-top {
+    border-color: #dee2e6 !important;
+}
+
+.category-item {
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-bottom: 1px solid #f8f9fa;
+    padding: 0.75rem 1rem;
+}
+
+.category-item:last-child {
+    border-bottom: none;
+}
+
+.category-item:hover {
+    background-color: #e3f2fd;
+    transform: translateX(2px);
+}
+
+.category-item.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+.category-item .fas.fa-tag {
+    color: #0056b3;
+}
+
+.category-item .fas.fa-external-link-alt {
+    color: #212529;
+    opacity: 0.6;
+}
+
+.category-item:hover .fas.fa-external-link-alt {
+    opacity: 1;
+    color: #0056b3;
+}
+
+/* Responsive Search Dropdown */
+@media (max-width: 768px) {
+    .search-dropdown {
+        max-width: 100%;
+        left: 0;
+        right: 0;
+    }
+
+    .category-item {
+        padding: 0.75rem;
+    }
+
+    .category-item span {
+        font-size: 0.9rem;
+    }
+}
+
+/* Search Form Focus Styles */
+#search-input:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 0 0.2rem rgba(0, 86, 179, 0.25);
+}
+
+/* Loading Spinner in Dropdown */
+.search-dropdown .spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Search Results Page Styles */
+.search-results .news-card {
+    height: 100%;
+}
+
+.search-results .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.search-results .badge {
+    font-size: 0.75rem;
+}
+
+/* Search Tips Section */
+.search-results .alert {
+    border-left: 4px solid #0056b3;
+}
+
+.search-results .alert-warning {
+    border-left-color: #ffc107;
+}
+
+.search-results .alert-info {
+    border-left-color: #0dcaf0;
+}
